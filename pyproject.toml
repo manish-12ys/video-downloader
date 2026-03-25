@@ -1,0 +1,10 @@
+[project]
+name = "video-downloader"
+version = "0.1.0"
+description = "Twitter/X video downloader and optional 1080p upscaler built with Streamlit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit",
+    "yt-dlp",
+]
